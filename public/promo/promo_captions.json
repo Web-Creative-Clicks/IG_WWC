@@ -1,0 +1,513 @@
+[
+  {
+    "text": "Is",
+    "startMs": 10,
+    "endMs": 120,
+    "timestampMs": 220,
+    "confidence": 0.923442
+  },
+  {
+    "text": " your",
+    "startMs": 120,
+    "endMs": 350,
+    "timestampMs": 460,
+    "confidence": 0.99617
+  },
+  {
+    "text": " business",
+    "startMs": 350,
+    "endMs": 850,
+    "timestampMs": 740,
+    "confidence": 0.999432
+  },
+  {
+    "text": " struggling",
+    "startMs": 850,
+    "endMs": 1520,
+    "timestampMs": 1220,
+    "confidence": 0.998348
+  },
+  {
+    "text": " to",
+    "startMs": 1520,
+    "endMs": 1590,
+    "timestampMs": 1440,
+    "confidence": 0.991711
+  },
+  {
+    "text": " get",
+    "startMs": 1590,
+    "endMs": 1770,
+    "timestampMs": 1660,
+    "confidence": 0.99752
+  },
+  {
+    "text": " noticed",
+    "startMs": 1770,
+    "endMs": 2200,
+    "timestampMs": 2020,
+    "confidence": 0.988429
+  },
+  {
+    "text": " online",
+    "startMs": 2200,
+    "endMs": 2570,
+    "timestampMs": 2540,
+    "confidence": 0.997096
+  },
+  {
+    "text": "?",
+    "startMs": 2570,
+    "endMs": 2800,
+    "timestampMs": 2780,
+    "confidence": 0.971069
+  },
+  {
+    "text": " We",
+    "startMs": 2800,
+    "endMs": 2990,
+    "timestampMs": 2980,
+    "confidence": 0.998692
+  },
+  {
+    "text": " can",
+    "startMs": 2990,
+    "endMs": 3280,
+    "timestampMs": 3180,
+    "confidence": 0.999329
+  },
+  {
+    "text": " change",
+    "startMs": 3280,
+    "endMs": 3870,
+    "timestampMs": 3460,
+    "confidence": 0.999451
+  },
+  {
+    "text": " that",
+    "startMs": 3870,
+    "endMs": 4530,
+    "timestampMs": 4200,
+    "confidence": 0.99976
+  },
+  {
+    "text": ".",
+    "startMs": 4530,
+    "endMs": 4540,
+    "timestampMs": 4660,
+    "confidence": 0.966767
+  },
+  {
+    "text": " Build",
+    "startMs": 4540,
+    "endMs": 4850,
+    "timestampMs": 4860,
+    "confidence": 0.998214
+  },
+  {
+    "text": " your",
+    "startMs": 4850,
+    "endMs": 5130,
+    "timestampMs": 5180,
+    "confidence": 0.998372
+  },
+  {
+    "text": " digital",
+    "startMs": 5130,
+    "endMs": 5570,
+    "timestampMs": 5540,
+    "confidence": 0.997409
+  },
+  {
+    "text": " presence",
+    "startMs": 5570,
+    "endMs": 6040,
+    "timestampMs": 5980,
+    "confidence": 0.998647
+  },
+  {
+    "text": " and",
+    "startMs": 6040,
+    "endMs": 6300,
+    "timestampMs": 6280,
+    "confidence": 0.999012
+  },
+  {
+    "text": " turn",
+    "startMs": 6300,
+    "endMs": 6640,
+    "timestampMs": 6440,
+    "confidence": 0.998281
+  },
+  {
+    "text": " passive",
+    "startMs": 6640,
+    "endMs": 7250,
+    "timestampMs": 6940,
+    "confidence": 0.998462
+  },
+  {
+    "text": " visitors",
+    "startMs": 7250,
+    "endMs": 7950,
+    "timestampMs": 7300,
+    "confidence": 0.995532
+  },
+  {
+    "text": " into",
+    "startMs": 7950,
+    "endMs": 8280,
+    "timestampMs": 7700,
+    "confidence": 0.992998
+  },
+  {
+    "text": " paying",
+    "startMs": 8280,
+    "endMs": 9440,
+    "timestampMs": 7960,
+    "confidence": 0.995063
+  },
+  {
+    "text": " clients",
+    "startMs": 9440,
+    "endMs": 9440,
+    "timestampMs": 8560,
+    "confidence": 0.99865
+  },
+  {
+    "text": ".",
+    "startMs": 9440,
+    "endMs": 9440,
+    "timestampMs": 9580,
+    "confidence": 0.929893
+  },
+  {
+    "text": " Through",
+    "startMs": 9440,
+    "endMs": 9890,
+    "timestampMs": 9820,
+    "confidence": 0.99843
+  },
+  {
+    "text": " world",
+    "startMs": 9890,
+    "endMs": 10210,
+    "timestampMs": 10220,
+    "confidence": 0.992615
+  },
+  {
+    "text": "-",
+    "startMs": 10210,
+    "endMs": 10270,
+    "timestampMs": 10460,
+    "confidence": 0.803967
+  },
+  {
+    "text": "class",
+    "startMs": 10270,
+    "endMs": 10590,
+    "timestampMs": 10500,
+    "confidence": 0.99899
+  },
+  {
+    "text": " web",
+    "startMs": 10590,
+    "endMs": 10780,
+    "timestampMs": 10760,
+    "confidence": 0.992059
+  },
+  {
+    "text": " design",
+    "startMs": 10780,
+    "endMs": 11160,
+    "timestampMs": 11220,
+    "confidence": 0.971017
+  },
+  {
+    "text": ",",
+    "startMs": 11160,
+    "endMs": 11350,
+    "timestampMs": 11540,
+    "confidence": 0.989508
+  },
+  {
+    "text": " stunning",
+    "startMs": 11350,
+    "endMs": 11800,
+    "timestampMs": 11740,
+    "confidence": 0.678233
+  },
+  {
+    "text": " mobile",
+    "startMs": 11800,
+    "endMs": 12200,
+    "timestampMs": 12100,
+    "confidence": 0.995951
+  },
+  {
+    "text": " applications",
+    "startMs": 12200,
+    "endMs": 12900,
+    "timestampMs": 12780,
+    "confidence": 0.991815
+  },
+  {
+    "text": ",",
+    "startMs": 12900,
+    "endMs": 12900,
+    "timestampMs": 13160,
+    "confidence": 0.976261
+  },
+  {
+    "text": " powerful",
+    "startMs": 12900,
+    "endMs": 13560,
+    "timestampMs": 13480,
+    "confidence": 0.998769
+  },
+  {
+    "text": " SEO",
+    "startMs": 13560,
+    "endMs": 13800,
+    "timestampMs": 13940,
+    "confidence": 0.992621
+  },
+  {
+    "text": " strategies",
+    "startMs": 13800,
+    "endMs": 14640,
+    "timestampMs": 14520,
+    "confidence": 0.996208
+  },
+  {
+    "text": ",",
+    "startMs": 14640,
+    "endMs": 14760,
+    "timestampMs": 14680,
+    "confidence": 0.574407
+  },
+  {
+    "text": " and",
+    "startMs": 14760,
+    "endMs": 14950,
+    "timestampMs": 14980,
+    "confidence": 0.817307
+  },
+  {
+    "text": " cutting",
+    "startMs": 14950,
+    "endMs": 15440,
+    "timestampMs": 15180,
+    "confidence": 0.999359
+  },
+  {
+    "text": "-",
+    "startMs": 15440,
+    "endMs": 15460,
+    "timestampMs": 15420,
+    "confidence": 0.532065
+  },
+  {
+    "text": "edge",
+    "startMs": 15460,
+    "endMs": 15710,
+    "timestampMs": 15420,
+    "confidence": 0.99878
+  },
+  {
+    "text": " AI",
+    "startMs": 15710,
+    "endMs": 15840,
+    "timestampMs": 15880,
+    "confidence": 0.986961
+  },
+  {
+    "text": " workflows",
+    "startMs": 15840,
+    "endMs": 16460,
+    "timestampMs": 16320,
+    "confidence": 0.970406
+  },
+  {
+    "text": ",",
+    "startMs": 16460,
+    "endMs": 16460,
+    "timestampMs": 16580,
+    "confidence": 0.863624
+  },
+  {
+    "text": " we",
+    "startMs": 16460,
+    "endMs": 16590,
+    "timestampMs": 16660,
+    "confidence": 0.997969
+  },
+  {
+    "text": " help",
+    "startMs": 16590,
+    "endMs": 16860,
+    "timestampMs": 16780,
+    "confidence": 0.99803
+  },
+  {
+    "text": " you",
+    "startMs": 16860,
+    "endMs": 17060,
+    "timestampMs": 17100,
+    "confidence": 0.999264
+  },
+  {
+    "text": " dominate",
+    "startMs": 17060,
+    "endMs": 17600,
+    "timestampMs": 17440,
+    "confidence": 0.998087
+  },
+  {
+    "text": " your",
+    "startMs": 17600,
+    "endMs": 17870,
+    "timestampMs": 17700,
+    "confidence": 0.999382
+  },
+  {
+    "text": " market",
+    "startMs": 17870,
+    "endMs": 18500,
+    "timestampMs": 18080,
+    "confidence": 0.99883
+  },
+  {
+    "text": ".",
+    "startMs": 18500,
+    "endMs": 18500,
+    "timestampMs": 18540,
+    "confidence": 0.910708
+  },
+  {
+    "text": " Grow",
+    "startMs": 18500,
+    "endMs": 18740,
+    "timestampMs": 18740,
+    "confidence": 0.997853
+  },
+  {
+    "text": " your",
+    "startMs": 18740,
+    "endMs": 18980,
+    "timestampMs": 19020,
+    "confidence": 0.99915
+  },
+  {
+    "text": " business",
+    "startMs": 18980,
+    "endMs": 19460,
+    "timestampMs": 19300,
+    "confidence": 0.999691
+  },
+  {
+    "text": " with",
+    "startMs": 19460,
+    "endMs": 19700,
+    "timestampMs": 19580,
+    "confidence": 0.999443
+  },
+  {
+    "text": " web",
+    "startMs": 19700,
+    "endMs": 19880,
+    "timestampMs": 19820,
+    "confidence": 0.930317
+  },
+  {
+    "text": "-",
+    "startMs": 19880,
+    "endMs": 19940,
+    "timestampMs": 19820,
+    "confidence": 0.555918
+  },
+  {
+    "text": "creat",
+    "startMs": 19940,
+    "endMs": 20230,
+    "timestampMs": 20080,
+    "confidence": 0.977558
+  },
+  {
+    "text": "ive",
+    "startMs": 20230,
+    "endMs": 20420,
+    "timestampMs": 20240,
+    "confidence": 0.999771
+  },
+  {
+    "text": " clicks",
+    "startMs": 20420,
+    "endMs": 20970,
+    "timestampMs": 20600,
+    "confidence": 0.949474
+  },
+  {
+    "text": ".",
+    "startMs": 20970,
+    "endMs": 20980,
+    "timestampMs": 21080,
+    "confidence": 0.980101
+  },
+  {
+    "text": " Stop",
+    "startMs": 20980,
+    "endMs": 21310,
+    "timestampMs": 21340,
+    "confidence": 0.999115
+  },
+  {
+    "text": " waiting",
+    "startMs": 21310,
+    "endMs": 22020,
+    "timestampMs": 21740,
+    "confidence": 0.996774
+  },
+  {
+    "text": ".",
+    "startMs": 22020,
+    "endMs": 22020,
+    "timestampMs": 22080,
+    "confidence": 0.727555
+  },
+  {
+    "text": " Start",
+    "startMs": 22020,
+    "endMs": 22340,
+    "timestampMs": 22340,
+    "confidence": 0.998963
+  },
+  {
+    "text": " your",
+    "startMs": 22340,
+    "endMs": 22580,
+    "timestampMs": 22600,
+    "confidence": 0.999214
+  },
+  {
+    "text": " project",
+    "startMs": 22580,
+    "endMs": 23020,
+    "timestampMs": 22940,
+    "confidence": 0.999203
+  },
+  {
+    "text": " today",
+    "startMs": 23020,
+    "endMs": 23320,
+    "timestampMs": 23360,
+    "confidence": 0.998041
+  },
+  {
+    "text": ".",
+    "startMs": 23320,
+    "endMs": 23540,
+    "timestampMs": 23520,
+    "confidence": 0.977446
+  }
+]
